@@ -18,8 +18,8 @@ public class Supply {
     private Long id;
 
     @Column(name = "supply_number", nullable = false, unique = true)
-    private String supply_number;
+    private String supplyNumber;
 
     @Column(name = "created_at", nullable = false)
-    private LocalDateTime createdAT;
+    private LocalDateTime createdAt;
 }

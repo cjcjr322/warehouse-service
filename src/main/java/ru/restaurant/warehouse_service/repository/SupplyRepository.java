@@ -5,5 +5,5 @@ import org.springframework.stereotype.Repository;
 import ru.restaurant.warehouse_service.entity.Supply;
 
 @Repository
-public interface SupllyRepository extends JpaRepository<Supply, Long> {
+public interface SupplyRepository extends JpaRepository<Supply, Long> {
 }
